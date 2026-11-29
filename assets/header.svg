@@ -43,9 +43,9 @@
   <text x="622" y="116" class="mono s13 dim">NAME</text>
     <text x="940" y="116" class="mono s13 fg" text-anchor="end">Ronut009</text>
     <text x="622" y="138" class="mono s13 dim">LV</text>
-    <text x="940" y="138" class="mono s13 fg" text-anchor="end">4</text>
+    <text x="940" y="138" class="mono s13 fg" text-anchor="end">5</text>
     <text x="622" y="160" class="mono s13 dim">EXP</text>
-    <text x="940" y="160" class="mono s13 fg" text-anchor="end">0</text>
+    <text x="940" y="160" class="mono s13 fg" text-anchor="end">213</text>
     <text x="622" y="182" class="mono s13 dim">LAST SAVE</text>
     <text x="940" y="182" class="mono s13 fg" text-anchor="end">2026-11-29</text>
 
@@ -99,14 +99,14 @@
 
   <!-- stats line -->
   <text x="40" y="446" class="mono s15 fg b">RONUT009</text>
-  <text x="150" y="446" class="mono s15 fg b">LV 4</text>
+  <text x="150" y="446" class="mono s15 fg b">LV 5</text>
   <text x="326" y="446" class="mono s13 fg b">HP</text>
   <rect x="360" y="430" width="220" height="20" fill="#ff2d3c"/>
   <rect x="360" y="430" width="220" height="20" fill="#ffe14d">
     <animate attributeName="width" values="0;220" dur="1.4s" begin="0.4s" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1" fill="freeze"/>
   </rect>
-  <text x="594" y="446" class="mono s15 fg b">0 / 0</text>
-  <text x="960" y="446" class="mono s13 dim" text-anchor="end">PARTY <tspan class="fg b">4</tspan>  ·  ★ <tspan class="yel b">0</tspan></text>
+  <text x="594" y="446" class="mono s15 fg b">222 / 222</text>
+  <text x="960" y="446" class="mono s13 dim" text-anchor="end">PARTY <tspan class="fg b">4</tspan>  ·  ★ <tspan class="yel b">2</tspan></text>
 
   <!-- menu -->
   <rect x="41.5" y="467.5" width="209" height="47" fill="#000" stroke="#ffffff" stroke-width="3"/>
