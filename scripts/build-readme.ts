@@ -83,7 +83,7 @@ function repoTable(repos: any[]): string {
       return `| **[${r.name}](${r.url})**${stars} | ${desc} | ${langs} | ${ago(r.pushedAt)} |`;
     });
   return [
-    "| Repo | What it is | Built with | Last pushed |",
+    "| Area | What it is | Built with | Last visited |",
     "|---|---|---|---|",
     ...rows,
   ].join("\n");
@@ -100,11 +100,11 @@ function statsBlock(u: any): string {
     year: "numeric",
   });
   return [
-    `🔥 &nbsp;**${c.contributionCalendar.totalContributions.toLocaleString()}** contributions in the last year`,
-    `📦 &nbsp;**${c.totalCommitContributions.toLocaleString()}** commits · **${c.totalPullRequestContributions}** PRs · **${c.totalIssueContributions}** issues`,
-    `📁 &nbsp;**${u.repositories.totalCount}** public repos · ⭐ **${stars}** stars earned`,
-    `👥 &nbsp;**${u.followers.totalCount}** followers · **${u.following.totalCount}** following`,
-    `🗓️ &nbsp;On GitHub since **${since}**`,
+    `❤️ &nbsp;**HP ${c.contributionCalendar.totalContributions.toLocaleString()}** — contributions in the last year`,
+    `✨ &nbsp;**EXP ${c.totalCommitContributions.toLocaleString()}** — commits · **${c.totalPullRequestContributions}** PRs · **${c.totalIssueContributions}** issues`,
+    `🗺️ &nbsp;**LV ${u.repositories.totalCount}** — public repos · ⭐ **${stars}** stars collected`,
+    `👥 &nbsp;**PARTY ${u.followers.totalCount}** — followers · **${u.following.totalCount}** following`,
+    `🕹️ &nbsp;New game started **${since}**`,
   ].join("  \n");
 }
 

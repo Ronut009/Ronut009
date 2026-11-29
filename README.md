@@ -8,15 +8,15 @@
      blob page, so clicking the banner would jump to the raw SVG file. -->
 <p align="center">
   <a href="https://github.com/Ronut009">
-    <img src="assets/header.svg" alt="Ronut009 — terminal banner" width="100%" />
+    <img src="assets/header.svg" alt="Ronut009 — retro RPG banner" width="100%" />
   </a>
 </p>
 
-## Hi, I'm Ronit 👋
+## ❤️ PLAYER 1 — RONIT
 
-`Ronut009` · India
+`Ronut009` · India · gamer first, developer second
 
-I build things end to end and ship them where people can actually use them. Right now that
+I'm a big gamer, so it figures the thing I'm proudest of is a game. I build things end to end and ship them where people can actually use them. Right now that
 means a 2D action platformer that runs in the browser on both PC and phone, a middleware that
 turns alert storms into one useful message, and a full-stack management app for a housing
 society.
@@ -25,21 +25,21 @@ I like the parts most people skip — offline caching, save slots, idempotent de
 and backoff. PulseGraph's whole pitch is one line: fire 500 correlated alerts in 10 seconds,
 get **one** Slack message with full context, not 500 pings.
 
-- 🎮 Shipping **Rakti: The Last Guardian** — playable on PC and mobile
-- 🔭 Currently building **PulseGraph** and the **Housing Society Management System**
-- 🌱 Learning my way around Next.js, Supabase, and async Python
-- 💬 Ask me about canvas game engines, FastAPI, SSE, or the transactional outbox pattern
-- 📫 **ronitjaiswal0907@gmail.com**
+- 🎮 **Main quest:** Rakti: The Last Guardian — playable on PC and mobile
+- 🗡️ **Side quests:** PulseGraph and the Housing Society Management System
+- 🌱 **Grinding XP in:** Next.js, Supabase, and async Python
+- 💬 **Talk to me about:** canvas game engines, FastAPI, SSE, or whatever game you're playing
+- 📫 **Send a message:** ronitjaiswal0907@gmail.com
 
 ---
 
-## 🚀 What I'm building
+## 🗺️ Quest log
 
 <table>
 <tr><td width="33%" valign="top">
 
 ### ⚔️ Rakti: The Last Guardian
-**Live — plays in the browser**
+**MAIN QUEST · live in the browser**
 
 2D action platformer in plain JavaScript and canvas. One build runs on PC (keyboard, mouse,
 gamepad) and phones (touch controls), with four levels, a boss, an endless mode, save slots,
@@ -50,7 +50,7 @@ and offline play as an installable app.
 </td><td width="33%" valign="top">
 
 ### 📡 PulseGraph
-**Hackathon build — VH26**
+**BOSS FIGHT · VH26 hackathon**
 
 Adaptive alert-fatigue middleware. Collapses duplicate alerts, predicts a quiet deadline,
 correlates incidents through a co-occurrence graph, and streams it all to a live dashboard.
@@ -60,7 +60,7 @@ correlates incidents through a co-occurrence graph, and streams it all to a live
 </td><td width="33%" valign="top">
 
 ### 🏢 Housing Society Manager
-**In active development**
+**SIDE QUEST · in progress**
 
 Management system for a housing society — residents, records, and online payments, with a
 Flask backend on Supabase and a Vercel deploy.
@@ -71,7 +71,7 @@ Flask backend on Supabase and a Vercel deploy.
 <tr><td valign="top">
 
 ### 🧪 PulseGraph demo app
-**Test fixture**
+**TRAINING ROOM · test fixture**
 
 A deliberately broken sample repo — six planted bugs, one of them surfacing as three
 different alerts across three services — built to test whether PulseGraph can find the
@@ -82,7 +82,7 @@ real culprit on its own.
 </td><td valign="top">
 
 ### 🔁 Outbox delivery
-**Inside PulseGraph**
+**HIDDEN AREA · inside PulseGraph**
 
 Decides what to send inside the write transaction, sends it later with retry and backoff —
 so a flaky Slack or PagerDuty call never loses an alert or sends it twice.
@@ -92,7 +92,7 @@ so a flaky Slack or PagerDuty call never loses an alert or sends it twice.
 </td><td valign="top">
 
 ### 🧾 Hash-chained audit log
-**Inside PulseGraph**
+**HIDDEN AREA · inside PulseGraph**
 
 Every raw event lands in a hash-chained ledger, with a verifier script — so the incident
 history can be checked for tampering, not just trusted.
@@ -104,13 +104,13 @@ history can be checked for tampering, not just trusted.
 
 ---
 
-## 🧰 Skills
+## 🎒 Inventory
 
 <table>
 <tr>
-<th align="left">I build with</th>
-<th align="left">I'm learning</th>
-<th align="left">I've shipped with</th>
+<th align="left">⚔️ Equipped</th>
+<th align="left">📈 Leveling up</th>
+<th align="left">🏆 Already beaten</th>
 </tr>
 <tr valign="top">
 <td>
@@ -142,7 +142,7 @@ history can be checked for tampering, not just trusted.
 </tr>
 </table>
 
-**Open every day:**
+**Daily loadout:**
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -151,26 +151,26 @@ history can be checked for tampering, not just trusted.
 
 ---
 
-## 📊 My GitHub, live
+## 📊 Player stats — live
 
-📁 &nbsp;**4** public repos  
-👥 &nbsp;**4** followers · **6** following  
-🗓️ &nbsp;On GitHub since **September 2025**
+🗺️ &nbsp;**LV 4** — public repos  
+👥 &nbsp;**PARTY 4** — followers · **6** following  
+🕹️ &nbsp;New game started **September 2025**
 
-### Everything that's public
+### 🗝️ Unlocked areas
 
-| Repo | What it is | Built with | Last pushed |
+| Area | What it is | Built with | Last visited |
 |---|---|---|---|
 | **[TEAMKOLBAR](https://github.com/Ronut009/TEAMKOLBAR)** | Rakti: The Last Guardian — 2D action platformer for PC and mobile | `JavaScript` `HTML` `CSS` | — |
 | **[housingscc](https://github.com/Ronut009/housingscc)** | Housing society management system — Flask + Supabase | `Python` `HTML` `CSS` `JavaScript` | — |
 | **[VH26-PIXEL-PERFECT](https://github.com/Ronut009/VH26-PIXEL-PERFECT)** | PulseGraph — adaptive alert-fatigue middleware | `Python` `TypeScript` | — |
 | **[PulseGraphdemoapp](https://github.com/Ronut009/PulseGraphdemoapp)** | Intentionally broken sample repo for testing PulseGraph | `Python` | — |
 
-<sub>☝️ This table builds itself from the GitHub API every day — stars and dates are always current.</sub>
+<sub>☝️ This map redraws itself from the GitHub API every day — stars and dates are always current.</sub>
 
 ---
 
-## 🐍 Watch the snake eat my commits
+## 🐍 Boss: the commit-eating snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ronut009/Ronut009/output/github-contribution-grid-snake-dark.svg" />
@@ -180,17 +180,19 @@ history can be checked for tampering, not just trusted.
 
 ---
 
-## 🎧 Outside the editor
+## 🎮 Outside the editor
 
-When I'm not shipping, I'm play-testing my own levels on a phone to see if the touch controls
-still feel right, drawing sprites and cutscene frames, or turning up at a hackathon to see
-what can be built in a weekend.
+When I'm not shipping, I'm gaming — usually story-heavy indie RPGs, the kind where the choices
+you make actually matter. The rest of the time I'm play-testing my own levels on a phone to see
+if the touch controls still feel right, or turning up at a hackathon to see what can be built in
+a weekend.
 
-![Gaming](https://img.shields.io/badge/Gaming-5865F2?style=flat-square&logo=steam&logoColor=white)
+![Gaming](https://img.shields.io/badge/Gaming-000000?style=flat-square&logo=steam&logoColor=white)
+![Indie RPGs](https://img.shields.io/badge/Indie_RPGs-FF2D3C?style=flat-square&logo=itchdotio&logoColor=white)
 ![Pixel Art](https://img.shields.io/badge/Game_Art-F24E1E?style=flat-square&logo=aseprite&logoColor=white)
 ![Hackathons](https://img.shields.io/badge/Hackathons-FF4088?style=flat-square&logo=devpost&logoColor=white)
 
 ---
 
-<sub>🤖 This README rebuilds itself daily from the GitHub API — last updated **first build**</sub>
-<img align="right" src="https://komarev.com/ghpvc/?username=Ronut009&style=flat-square&color=8E2DE2&label=Profile+views" />
+<sub>💾 * The README saved itself. Last save: **first build**</sub>
+<img align="right" src="https://komarev.com/ghpvc/?username=Ronut009&style=flat-square&color=FF2D3C&label=Encounters" />
