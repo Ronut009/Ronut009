@@ -37,10 +37,10 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet README.md; then
-            echo "No changes to README.md"
+          if git diff --quiet README.md assets/header.svg; then
+            echo "No changes to README.md or assets/header.svg"
             exit 0
           fi
-          git add README.md
+          git add README.md assets/header.svg
           git commit -m "chore: refresh README from live GitHub data"
           git push
