@@ -148,9 +148,9 @@ export function buildHeader(u: any, today: string): string {
 
   /* quest log */
   const quests: [string, string][] = [
-    ["RAKTI", "2D platformer · PC + mobile, offline"],
     ["PULSEGRAPH", "500 alert pings → 1 useful message"],
     ["HOUSING MGR", "Flask · Supabase · Razorpay"],
+    ["RAKTI", "2D JS game · PC + mobile, offline"],
     ["DEMO APP", "6 planted bugs, zero hints"],
   ];
   const questRows = quests
@@ -192,7 +192,7 @@ export function buildHeader(u: any, today: string): string {
   const heartPath = "M 0 0 C 40 -50, 110 -30, 90 20 S -10 60, -60 20 S -40 -40, 0 0 Z";
 
   /* menu buttons + moving cursor */
-  const labels = ["CODE", "SHIP", "PLAY", "SAVE"];
+  const labels = ["CODE", "SHIP", "TEST", "SAVE"];
   const BW = 212, BG = 24, BX = 40, BY = 466, BH = 50;
   const buttons = labels
     .map((l, i) => {

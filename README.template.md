@@ -8,27 +8,28 @@
      blob page, so clicking the banner would jump to the raw SVG file. -->
 <p align="center">
   <a href="https://github.com/Ronut009">
-    <img src="assets/header.svg" alt="Ronut009 — retro RPG banner" width="100%" />
+    <img src="assets/header.svg" alt="Ronut009 — retro terminal banner" width="100%" />
   </a>
 </p>
 
 ## ❤️ PLAYER 1 — RONIT
 
-`Ronut009` · India · gamer first, developer second
+`Ronut009` · Mumbai, India · 2nd-year @ Atharva University
 
-I'm a big gamer, so it figures the thing I'm proudest of is a game. I build things end to end and ship them where people can actually use them. Right now that
-means a 2D action platformer that runs in the browser on both PC and phone, a middleware that
-turns alert storms into one useful message, and a full-stack management app for a housing
-society.
+I'm a software developer in my second year at Atharva University, Mumbai. I like building
+things end to end and shipping them where people can actually use them. Right now that means
+a middleware that turns alert storms into one useful message, a full-stack management app for
+a housing society, and **Rakti** — a 2D action game I built in plain JavaScript that runs in the
+browser on both PC and phone.
 
 I like the parts most people skip — offline caching, save slots, idempotent delivery, retry
 and backoff. PulseGraph's whole pitch is one line: fire 500 correlated alerts in 10 seconds,
 get **one** Slack message with full context, not 500 pings.
 
-- 🎮 **Main quest:** Rakti: The Last Guardian — playable on PC and mobile
-- 🗡️ **Side quests:** PulseGraph and the Housing Society Management System
-- 🌱 **Grinding XP in:** Next.js, Supabase, and async Python
-- 💬 **Talk to me about:** canvas game engines, FastAPI, SSE, or whatever game you're playing
+- 🛠️ **Currently building:** PulseGraph and the Housing Society Management System
+- ⚔️ **Shipped:** Rakti: The Last Guardian — plain JavaScript + canvas, live on PC and mobile
+- 🌱 **Leveling up in:** Next.js, Supabase, and async Python
+- 💬 **Ask me about:** FastAPI, SSE, real-time dashboards, or the transactional outbox pattern
 - 📫 **Send a message:** ronitjaiswal0907@gmail.com
 
 ---
@@ -38,24 +39,24 @@ get **one** Slack message with full context, not 500 pings.
 <table>
 <tr><td width="33%" valign="top">
 
+### 📡 PulseGraph
+**MAIN QUEST · VH26 hackathon**
+
+Adaptive alert-fatigue middleware. Collapses duplicate alerts, predicts a quiet deadline,
+correlates incidents through a co-occurrence graph, and streams it all to a live dashboard.
+
+[`→ source`](https://github.com/Ronut009/VH26-PIXEL-PERFECT) · `FastAPI` `SQLite` `Next.js`
+
+</td><td width="33%" valign="top">
+
 ### ⚔️ Rakti: The Last Guardian
-**MAIN QUEST · live in the browser**
+**COMPLETED · live in the browser**
 
 2D action platformer in plain JavaScript and canvas. One build runs on PC (keyboard, mouse,
 gamepad) and phones (touch controls), with four levels, a boss, an endless mode, save slots,
 and offline play as an installable app.
 
 [`→ source`](https://github.com/Ronut009/TEAMKOLBAR) · `JavaScript` `Canvas` `PWA`
-
-</td><td width="33%" valign="top">
-
-### 📡 PulseGraph
-**BOSS FIGHT · VH26 hackathon**
-
-Adaptive alert-fatigue middleware. Collapses duplicate alerts, predicts a quiet deadline,
-correlates incidents through a co-occurrence graph, and streams it all to a live dashboard.
-
-[`→ source`](https://github.com/Ronut009/VH26-PIXEL-PERFECT) · `FastAPI` `SQLite` `Next.js`
 
 </td><td width="33%" valign="top">
 
@@ -170,20 +171,6 @@ history can be checked for tampering, not just trusted.
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ronut009/Ronut009/output/github-contribution-grid-snake.svg" />
   <img alt="contribution snake animation" src="https://raw.githubusercontent.com/Ronut009/Ronut009/output/github-contribution-grid-snake.svg" />
 </picture>
-
----
-
-## 🎮 Outside the editor
-
-When I'm not shipping, I'm gaming — usually story-heavy indie RPGs, the kind where the choices
-you make actually matter. The rest of the time I'm play-testing my own levels on a phone to see
-if the touch controls still feel right, or turning up at a hackathon to see what can be built in
-a weekend.
-
-![Gaming](https://img.shields.io/badge/Gaming-000000?style=flat-square&logo=steam&logoColor=white)
-![Indie RPGs](https://img.shields.io/badge/Indie_RPGs-FF2D3C?style=flat-square&logo=itchdotio&logoColor=white)
-![Pixel Art](https://img.shields.io/badge/Game_Art-F24E1E?style=flat-square&logo=aseprite&logoColor=white)
-![Hackathons](https://img.shields.io/badge/Hackathons-FF4088?style=flat-square&logo=devpost&logoColor=white)
 
 ---
 
