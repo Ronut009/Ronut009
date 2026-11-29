@@ -153,7 +153,9 @@ history can be checked for tampering, not just trusted.
 
 ## 📊 Player stats — live
 
-🗺️ &nbsp;**LV 4** — public repos  
+❤️ &nbsp;**HP 221** — contributions in the last year  
+✨ &nbsp;**EXP 212** — commits · **4** PRs · **0** issues  
+🗺️ &nbsp;**LV 5** — public repos · ⭐ **2** stars collected  
 👥 &nbsp;**PARTY 4** — followers · **6** following  
 🕹️ &nbsp;New game started **September 2025**
 
@@ -161,10 +163,10 @@ history can be checked for tampering, not just trusted.
 
 | Area | What it is | Built with | Last visited |
 |---|---|---|---|
-| **[TEAMKOLBAR](https://github.com/Ronut009/TEAMKOLBAR)** | Rakti: The Last Guardian — 2D action platformer for PC and mobile | `JavaScript` `HTML` `CSS` | — |
-| **[housingscc](https://github.com/Ronut009/housingscc)** | Housing society management system — Flask + Supabase | `Python` `HTML` `CSS` `JavaScript` | — |
-| **[VH26-PIXEL-PERFECT](https://github.com/Ronut009/VH26-PIXEL-PERFECT)** | PulseGraph — adaptive alert-fatigue middleware | `Python` `TypeScript` | — |
-| **[PulseGraphdemoapp](https://github.com/Ronut009/PulseGraphdemoapp)** | Intentionally broken sample repo for testing PulseGraph | `Python` | — |
+| **[TEAMKOLBAR](https://github.com/Ronut009/TEAMKOLBAR)** ⭐ 2 | _no description yet_ | `JavaScript` `CSS` `HTML` | 13 days ago |
+| **[housingscc](https://github.com/Ronut009/housingscc)** | This is a test society managment website | `HTML` `Python` `PLpgSQL` | 2 months ago |
+| **[VH26-PIXEL-PERFECT](https://github.com/Ronut009/VH26-PIXEL-PERFECT)** | _no description yet_ | `Python` `TypeScript` `CSS` `JavaScript` | 2 months ago |
+| **[PulseGraphdemoapp](https://github.com/Ronut009/PulseGraphdemoapp)** | _no description yet_ | `Python` | 2 months ago |
 
 <sub>☝️ This map redraws itself from the GitHub API every day — stars and dates are always current.</sub>
 
@@ -194,5 +196,5 @@ a weekend.
 
 ---
 
-<sub>💾 * The README saved itself. Last save: **first build**</sub>
+<sub>💾 * The README saved itself. Last save: **30 Nov 2026, 12:49 am IST**</sub>
 <img align="right" src="https://komarev.com/ghpvc/?username=Ronut009&style=flat-square&color=FF2D3C&label=Encounters" />
