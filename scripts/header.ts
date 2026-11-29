@@ -151,11 +151,10 @@ export function buildHeader(u: any, today: string): string {
     ["PULSEGRAPH", "500 alert pings → 1 useful message"],
     ["HOUSING MGR", "Flask · Supabase · Razorpay"],
     ["RAKTI", "2D JS game · PC + mobile, offline"],
-    ["DEMO APP", "6 planted bugs, zero hints"],
   ];
   const questRows = quests
     .map(([name, note], i) => {
-      const y = 280 + i * 26;
+      const y = 284 + i * 32;
       return fadeIn(
         `${sprite(HEART, 2, RED, 64, y - 11)}
       <text x="84" y="${y}" class="mono s14 yel b">${name}</text>

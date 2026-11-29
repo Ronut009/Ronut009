@@ -69,38 +69,6 @@ Flask backend on Supabase and a Vercel deploy.
 [`→ source`](https://github.com/Ronut009/housingscc) · `Flask` `Supabase` `Razorpay`
 
 </td></tr>
-<tr><td valign="top">
-
-### 🧪 PulseGraph demo app
-**TRAINING ROOM · test fixture**
-
-A deliberately broken sample repo — six planted bugs, one of them surfacing as three
-different alerts across three services — built to test whether PulseGraph can find the
-real culprit on its own.
-
-[`→ source`](https://github.com/Ronut009/PulseGraphdemoapp) · `Python`
-
-</td><td valign="top">
-
-### 🔁 Outbox delivery
-**HIDDEN AREA · inside PulseGraph**
-
-Decides what to send inside the write transaction, sends it later with retry and backoff —
-so a flaky Slack or PagerDuty call never loses an alert or sends it twice.
-
-`asyncio` `Slack API` `PagerDuty`
-
-</td><td valign="top">
-
-### 🧾 Hash-chained audit log
-**HIDDEN AREA · inside PulseGraph**
-
-Every raw event lands in a hash-chained ledger, with a verifier script — so the incident
-history can be checked for tampering, not just trusted.
-
-`Python` `SQLite WAL`
-
-</td></tr>
 </table>
 
 ---

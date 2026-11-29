@@ -73,13 +73,23 @@ function ago(iso: string): string {
   return `${years} year${years > 1 ? "s" : ""} ago`;
 }
 
+/** Repos kept off the "Unlocked areas" table. */
+const HIDDEN = new Set(["pulsegraphdemoapp"]);
+
+/** Used when a repo has no description set on GitHub. */
+const DESCRIPTIONS: Record<string, string> = {
+  teamkolbar:
+    "⚔️ Rakti: The Last Guardian — 2D action platformer in plain JavaScript + canvas. One build for PC (keyboard, mouse, gamepad) and phones (touch), installable and playable offline",
+};
+
 function repoTable(repos: any[]): string {
   const rows = repos
     .filter((r) => !r.isEmpty && r.name.toLowerCase() !== LOGIN.toLowerCase())
+    .filter((r) => !HIDDEN.has(r.name.toLowerCase()))
     .map((r) => {
       const langs = r.languages.nodes.map((l: any) => `\`${l.name}\``).join(" ") || "—";
       const stars = r.stargazerCount > 0 ? ` ⭐ ${r.stargazerCount}` : "";
-      const desc = r.description?.trim() || "_no description yet_";
+      const desc = r.description?.trim() || DESCRIPTIONS[r.name.toLowerCase()] || "_no description yet_";
       return `| **[${r.name}](${r.url})**${stars} | ${desc} | ${langs} | ${ago(r.pushedAt)} |`;
     });
   return [
