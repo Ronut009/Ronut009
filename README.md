@@ -69,38 +69,6 @@ Flask backend on Supabase and a Vercel deploy.
 [`→ source`](https://github.com/Ronut009/housingscc) · `Flask` `Supabase` `Razorpay`
 
 </td></tr>
-<tr><td valign="top">
-
-### 🧪 PulseGraph demo app
-**TRAINING ROOM · test fixture**
-
-A deliberately broken sample repo — six planted bugs, one of them surfacing as three
-different alerts across three services — built to test whether PulseGraph can find the
-real culprit on its own.
-
-[`→ source`](https://github.com/Ronut009/PulseGraphdemoapp) · `Python`
-
-</td><td valign="top">
-
-### 🔁 Outbox delivery
-**HIDDEN AREA · inside PulseGraph**
-
-Decides what to send inside the write transaction, sends it later with retry and backoff —
-so a flaky Slack or PagerDuty call never loses an alert or sends it twice.
-
-`asyncio` `Slack API` `PagerDuty`
-
-</td><td valign="top">
-
-### 🧾 Hash-chained audit log
-**HIDDEN AREA · inside PulseGraph**
-
-Every raw event lands in a hash-chained ledger, with a verifier script — so the incident
-history can be checked for tampering, not just trusted.
-
-`Python` `SQLite WAL`
-
-</td></tr>
 </table>
 
 ---
@@ -154,8 +122,8 @@ history can be checked for tampering, not just trusted.
 
 ## 📊 Player stats — live
 
-❤️ &nbsp;**HP 226** — contributions in the last year  
-✨ &nbsp;**EXP 217** — commits · **4** PRs · **0** issues  
+❤️ &nbsp;**HP 227** — contributions in the last year  
+✨ &nbsp;**EXP 218** — commits · **4** PRs · **0** issues  
 🗺️ &nbsp;**LV 5** — public repos · ⭐ **2** stars collected  
 👥 &nbsp;**PARTY 4** — followers · **6** following  
 🕹️ &nbsp;New game started **September 2025**
@@ -164,10 +132,9 @@ history can be checked for tampering, not just trusted.
 
 | Area | What it is | Built with | Last visited |
 |---|---|---|---|
-| **[TEAMKOLBAR](https://github.com/Ronut009/TEAMKOLBAR)** ⭐ 2 | _no description yet_ | `JavaScript` `CSS` `HTML` | 13 days ago |
+| **[TEAMKOLBAR](https://github.com/Ronut009/TEAMKOLBAR)** ⭐ 2 | ⚔️ Rakti: The Last Guardian — 2D action platformer in plain JavaScript + canvas. One build for PC (keyboard, mouse, gamepad) and phones (touch), installable and playable offline | `JavaScript` `CSS` `HTML` | 13 days ago |
 | **[housingscc](https://github.com/Ronut009/housingscc)** | This is a test society managment website | `HTML` `Python` `PLpgSQL` | 2 months ago |
 | **[VH26-PIXEL-PERFECT](https://github.com/Ronut009/VH26-PIXEL-PERFECT)** | _no description yet_ | `Python` `TypeScript` `CSS` `JavaScript` | 2 months ago |
-| **[PulseGraphdemoapp](https://github.com/Ronut009/PulseGraphdemoapp)** | _no description yet_ | `Python` | 2 months ago |
 
 <sub>☝️ This map redraws itself from the GitHub API every day — stars and dates are always current.</sub>
 
@@ -183,5 +150,5 @@ history can be checked for tampering, not just trusted.
 
 ---
 
-<sub>💾 * The README saved itself. Last save: **30 Nov 2026, 12:57 am IST**</sub>
+<sub>💾 * The README saved itself. Last save: **30 Nov 2026, 12:59 am IST**</sub>
 <img align="right" src="https://komarev.com/ghpvc/?username=Ronut009&style=flat-square&color=FF2D3C&label=Encounters" />
