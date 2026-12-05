@@ -132,9 +132,9 @@ Flask backend on Supabase and a Vercel deploy.
 
 | Area | What it is | Built with | Last visited |
 |---|---|---|---|
-| **[TEAMKOLBAR](https://github.com/Ronut009/TEAMKOLBAR)** ⭐ 2 | ⚔️ Rakti: The Last Guardian — 2D action platformer in plain JavaScript + canvas. One build for PC (keyboard, mouse, gamepad) and phones (touch), installable and playable offline | `JavaScript` `CSS` `HTML` | 17 days ago |
+| **[TEAMKOLBAR](https://github.com/Ronut009/TEAMKOLBAR)** ⭐ 2 | ⚔️ Rakti: The Last Guardian — 2D action platformer in plain JavaScript + canvas. One build for PC (keyboard, mouse, gamepad) and phones (touch), installable and playable offline | `JavaScript` `CSS` `HTML` | 18 days ago |
 | **[housingscc](https://github.com/Ronut009/housingscc)** | This is a test society managment website | `HTML` `Python` `PLpgSQL` | 2 months ago |
-| **[VH26-PIXEL-PERFECT](https://github.com/Ronut009/VH26-PIXEL-PERFECT)** | _no description yet_ | `Python` `TypeScript` `CSS` `JavaScript` | 2 months ago |
+| **[VH26-PIXEL-PERFECT](https://github.com/Ronut009/VH26-PIXEL-PERFECT)** | _no description yet_ | `Python` `TypeScript` `CSS` `JavaScript` | 3 months ago |
 
 <sub>☝️ This map redraws itself from the GitHub API every day — stars and dates are always current.</sub>
 
@@ -150,5 +150,5 @@ Flask backend on Supabase and a Vercel deploy.
 
 ---
 
-<sub>💾 * The README saved itself. Last save: **4 Dec 2026, 8:37 am IST**</sub>
+<sub>💾 * The README saved itself. Last save: **5 Dec 2026, 4:08 pm IST**</sub>
 <img align="right" src="https://komarev.com/ghpvc/?username=Ronut009&style=flat-square&color=FF2D3C&label=Encounters" />
